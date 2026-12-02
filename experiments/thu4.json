@@ -1,0 +1,15 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Thêm mosaic xác suất 0.5 vào thu3 để đo tác động bổ sung của augmentation nâng cao."
+}
