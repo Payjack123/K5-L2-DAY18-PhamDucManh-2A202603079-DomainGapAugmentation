@@ -1,0 +1,32 @@
+{
+  "previous_labels_hash": "0f23008e364f",
+  "new_labels_hash": "b29dadce33bd",
+  "source_xml_sha256_before": "5875efaa83ae259008309baee2b2a3c4bd24a2bc3a40949a52f40def3879c991",
+  "changes": [
+    {
+      "image": "r019.jpg",
+      "action": "delete",
+      "label": "car",
+      "bounds": [
+        0,
+        274,
+        182,
+        300
+      ],
+      "reason": "Box ôm nắp ca-pô của xe gắn camera, không phải xe độc lập cần phát hiện."
+    },
+    {
+      "image": "r030.jpg",
+      "action": "delete",
+      "label": "car",
+      "bounds": [
+        3,
+        273,
+        228,
+        300
+      ],
+      "reason": "Box ôm nắp ca-pô của xe gắn camera, không phải xe độc lập cần phát hiện."
+    }
+  ],
+  "effect": "Cần train lại baseline và các thử nghiệm; kết quả cũ không dùng chung với bộ nhãn mới."
+}
