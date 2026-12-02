@@ -4,7 +4,7 @@ Họ và tên: Phạm Đức Mạnh
 
 Mã số: 2A202603079
 
-Link fork GitHub: https://github.com/Payjack123/K5-L2L3-Lab-Day18-PhamDucManh-2A202603079-DomainGap-Augmentation
+Link fork GitHub: https://github.com/Payjack123/K5-L2-DAY18-PhamDucManh-2A202603079-DomainGapAugmentation
 
 Nơi train: Google Colab. Hai baseline và cả bốn thử nghiệm chính thức đều chạy GPU (`device: 0`).
 
