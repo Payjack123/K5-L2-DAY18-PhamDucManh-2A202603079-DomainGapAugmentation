@@ -1,0 +1,23 @@
+{
+  "labels": "b29dadce33bd",
+  "protocol": 2,
+  "seed": 0,
+  "verified_predictions_on": [
+    "test_real",
+    "test_synth"
+  ],
+  "sources": {
+    "ket_qua (5).zip": {
+      "sha256": "6a2a2dcd5fd9513e90a2a9b568be6b532dbf64393175edf3dc703b1427f39291",
+      "runs": [
+        "real_only",
+        "synth_only",
+        "thu1",
+        "thu2",
+        "thu3",
+        "thu4"
+      ]
+    }
+  },
+  "device_note": "All six official runs use GPU device 0; thu2 replaces the earlier CPU run."
+}

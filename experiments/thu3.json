@@ -1,4 +1,5 @@
 {
+  "note": "Thêm lật ngang xác suất 50% vào thu2 để kiểm tra augmentation đơn giản.",
   "real": 1,
   "synth": {
     "count": 100
@@ -9,6 +10,5 @@
   "offline": {},
   "iterations": 400,
   "imgsz": 480,
-  "freeze": 10,
-  "note": "Thêm lật ngang xác suất 0.5 vào thu2 để đo riêng tác động của augmentation đơn giản."
+  "freeze": 10
 }
